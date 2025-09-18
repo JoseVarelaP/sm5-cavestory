@@ -1,0 +1,1 @@
+return Def.ActorFrame{ LoadActor("Screen out"); }
